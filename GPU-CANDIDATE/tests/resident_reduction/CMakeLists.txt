@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(resident_reduction C)
+add_executable(resident_reduction_harness ledger_harness.c ../legacy_mirror_disabled.c ../../src/solver/msxreduction_ledger.c)
+target_include_directories(resident_reduction_harness PRIVATE ../../src/solver ../../src ../../EPANET2.2/SRC_engines/include)
+target_compile_definitions(resident_reduction_harness PRIVATE _CRT_SECURE_NO_WARNINGS)

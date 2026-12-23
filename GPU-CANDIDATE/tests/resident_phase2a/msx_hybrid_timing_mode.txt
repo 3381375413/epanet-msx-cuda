@@ -1,0 +1,3 @@
+enabled=1
+clock_scope=region_and_quality_step
+per_segment_clock_reads=0
